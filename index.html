@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afzal - Portfolio</title>
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">M. Afzal Riyal fauzi</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="./assets/afzal-profile.jpg" alt="Afzal Profile" class="profile-img">
+            </div>
+            <h1 class="hero-name">Afzal</h1>
+            <p class="hero-status">Mahasiswa D4 Teknik Informatika</p>
+            <p class="hero-description">Passionate Informatics Engineering student who loves learning programming and technology.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#certificates" class="btn btn-secondary">View Certificates</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <!-- Download CV Button -->
+                <a href="./assets/Afzal-cv.pdf" download class="btn btn-cv">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Halo! Saya adalah mahasiswa D4 Teknik Informatika yang sangat antusias dalam dunia pemrograman dan teknologi. Saya memiliki passion yang besar dalam mengembangkan solusi berbasis teknologi dan selalu berusaha untuk terus belajar hal-hal baru.</p>
+                    <p>Saya percaya bahwa teknologi dapat membantu kehidupan manusia menjadi lebih baik, dan saya ingin menjadi bagian dari perubahan positif tersebut.</p>
+                </div>
+                <div class="about-details">
+                    <div class="detail-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Background</h3>
+                        <p>Informatics Engineering Student </p>
+                    </div>
+                    <div class="detail-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Interest</h3>
+                        <p>Programming, Software Development, Problem Solving</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2><br />
+            <p class="skills-subtitle">Skills yang dibutuhkan di industri teknologi (sedang dipelajari)</p>
+            
+            <div class="skills-grid">
+                <!-- Skill 1: HTML -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <span class="skill-name">HTML</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="85"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill 2: CSS -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <span class="skill-name">CSS</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="70"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill 3: JavaScript -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">10%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="10"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill 4: Python -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <span class="skill-name">Python</span>
+                        <span class="skill-percentage">48%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="48"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill 5: Java -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <span class="skill-name">Java</span>
+                        <span class="skill-percentage">45%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="45"></div>
+                    </div>
+                </div>
+                
+                <!-- Skill 6: Git & GitHub -->
+                <div class="skill-card fade-in">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-percentage">40%</span>
+                    </div>
+                    <div class="skill-progress-bar">
+                        <div class="skill-progress-fill" data-width="40"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- ========================================
+                   PENUGASAN 2 - DITAMBAHKAN
+                   ======================================== -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3 class="project-title">Penugasan 2</h3>
+                    <p class="project-description">
+                        Dokumen Term of Reference (TOR) ini disusun sebagai bagian
+                        dari tugas akademik untuk melatih kemampuan analisis, perencanaan, 
+                        dan penyusunan dokumen teknis secara terstruktur.
+                        Dalam tugas ini, saya belajar bagaimana merancang ruang lingkup pekerjaan, 
+                        menentukan tujuan, serta menyusun struktur dokumen formal yang sesuai dengan standar profesional.
+                    </p>
+                    <!-- Button membuka PDF di tab baru -->
+                    <a href="./Project/TOR-Afzal.pdf" target="_blank" class="btn btn-project">
+                        <i class="fas fa-external-link-alt"></i> View PDF
+                    </a>
+                </div>
+                
+                <!-- ========================================
+                   PENUGASAN 3 - DITAMBAHKAN
+                   ======================================== -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="project-title">Penugasan 3</h3>
+                    <p class="project-description">
+                        Proyek ini merupakan pembuatan infografis sebagai media 
+                        penyampaian informasi secara visual dan komunikatif.
+                        Dalam tugas ini, saya menggabungkan pemahaman materi dengan desain visual agar informasi 
+                        dapat disampaikan secara jelas, ringkas, dan menarik.
+                    </p>
+                    <!-- Button menampilkan gambar di modal popup -->
+                    <button class="btn btn-project view-image-btn" data-image="./Project/Infografis-Afzal.png">
+                        <i class="fas fa-eye"></i> View Image
+                    </button>
+                </div>
+                
+                <!-- ========================================
+                   PENUGASAN 4 (VIDEO) - DITAMBAHKAN
+                   ======================================== -->
+                <div class="project-card fade-in">
+                    <div class="project-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="project-title">Penugasan 4</h3>
+                    <p class="project-description">
+                        Pembuatan video presentasi sebagai media komunikasi digital 
+                        untuk menyampaikan materi secara interaktif dan terstruktur.
+                        Melalui tugas ini, saya mengembangkan kemampuan public speaking, 
+                        penyusunan materi, serta pemanfaatan teknologi multimedia.
+                    </p>
+                    <!-- Tombol untuk membuka video di modal -->
+                    <button class="btn btn-project view-video-btn" data-video="./Project/Video-Afzal.mp4">
+                        <i class="fas fa-play"></i> Lihat Video
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            <div class="certificates-grid">
+                <!-- Certificate 1 -->
+                <div class="certificate-card fade-in">
+                    <div class="certificate-image">
+                        <img src="./certificate/certificate-example.jpg" alt="Certificate 1">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Web Development Bootcamp</h3>
+                        <p>Completed comprehensive web development course</p>
+                        <!-- View Certificate Button with Modal -->
+                        <button class="btn btn-certificate view-certificate-btn" data-certificate="./certificate/certificate-example.jpg">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Certificate 2 -->
+                <div class="certificate-card fade-in">
+                    <div class="certificate-image">
+                        <img src="./certificate/certificate-example.jpg" alt="Certificate 2">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Python Programming Expert</h3>
+                        <p>Advanced Python programming certification</p>
+                        <!-- View Certificate Button with Modal -->
+                        <button class="btn btn-certificate view-certificate-btn" data-certificate="./certificate/certificate-example.jpg">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Certificate 3 -->
+                <div class="certificate-card fade-in">
+                    <div class="certificate-image">
+                        <img src="./certificate/certificate-example.jpg" alt="Certificate 3">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Data Science Fundamentals</h3>
+                        <p>Introduction to data science and analytics</p>
+                        <!-- View Certificate Button with Modal -->
+                        <button class="btn btn-certificate view-certificate-btn" data-certificate="./certificate/certificate-example.jpg">
+                            <i class="fas fa-external-link-alt"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+       CERTIFICATE MODAL - DITAMBAHKAN
+       ======================================== -->
+    <div id="certificateModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-image-container">
+                <img id="modalCertificateImage" src="" alt="Certificate Full View">
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+       VIDEO MODAL (UNTUK PENUGASAN 4) - DITAMBAHKAN
+       ======================================== -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content modal-video-content">
+            <span class="modal-close modal-video-close">&times;</span>
+            <div class="video-modal-container">
+<video id="modalVideoPlayer" controls preload="auto" playsinline>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">Feel free to reach out for collaborations or just a friendly chat</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/riyalfz4l_/" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="mailto:riyalafzal@email.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com/riyalafzal-arch" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Afzal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
